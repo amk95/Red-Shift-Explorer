@@ -1,0 +1,5 @@
+# PySide6-Essentials is PySide6 without the large add-ons (web engine, 3D, ...).
+# The import name is still PySide6. If you already have PySide6, that works too.
+PySide6-Essentials>=6.7,<7
+numpy>=1.26,<3
+scipy>=1.11,<2
